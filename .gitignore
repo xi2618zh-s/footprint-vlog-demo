@@ -1,0 +1,12 @@
+# Public repo holds the demo itself (index.html, css/, js/, README.md) and the README screenshots.
+# Everything below is local working material and stays out of the repo.
+CLAUDE.md
+DEVLOG.md
+docs/*
+!docs/assets/
+tools/
+交付/
+
+.claude/
+.DS_Store
+Thumbs.db

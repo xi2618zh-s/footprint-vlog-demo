@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>足迹成片 · 概念 Demo</title>
+  <meta name="description" content="AI 与内容创作产品原型：把一次旅行的几百个照片、实况和视频自动整理好，再选一种讲法成片。">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23FF5A36'/%3E%3Cpath d='M9 23c4-1 3-7 7-8s4-5 7-6' fill='none' stroke='white' stroke-width='2.4' stroke-linecap='round'/%3E%3Ccircle cx='9' cy='23' r='2.6' fill='white'/%3E%3Ccircle cx='23' cy='9' r='2.6' fill='white'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="stage">
+    <div class="device-wrap" id="deviceWrap">
+      <div class="device" id="device">
+        <div class="phone" id="phone">
+          <div class="statusbar" aria-hidden="true">
+            <span class="sb-time">17:42</span>
+            <span class="sb-island"></span>
+            <span class="sb-icons">
+              <svg width="18" height="12" viewBox="0 0 18 12"><rect x="0" y="8" width="3" height="4" rx="1" fill="currentColor"/><rect x="5" y="5" width="3" height="7" rx="1" fill="currentColor"/><rect x="10" y="2.5" width="3" height="9.5" rx="1" fill="currentColor"/><rect x="15" y="0" width="3" height="12" rx="1" fill="currentColor" opacity=".35"/></svg>
+              <span class="sb-net">5G</span>
+              <svg width="27" height="13" viewBox="0 0 27 13"><rect x=".5" y=".5" width="23" height="12" rx="3.5" fill="none" stroke="currentColor" opacity=".4"/><rect x="2" y="2" width="15" height="9" rx="2" fill="currentColor"/><rect x="25" y="4.5" width="1.6" height="4" rx=".8" fill="currentColor" opacity=".4"/></svg>
+            </span>
+          </div>
+          <main id="screen" class="screen-host"></main>
+          <div id="banner" class="banner" role="status"></div>
+          <div id="sheetLayer" class="sheet-layer"><div id="sheet" class="sheet" role="dialog" aria-modal="true"></div></div>
+          <div id="modal" class="modal-layer"></div>
+          <div id="toast" class="toast" role="status" aria-live="polite"></div>
+          <div class="home-indicator" aria-hidden="true"></div>
+        </div>
+      </div>
+    </div>
+
+    <aside class="panel" id="panel" aria-label="演示说明">
+      <button class="panel-close" id="panelClose" aria-label="关闭说明">×</button>
+      <div class="panel-badge">AI Vlog · 概念 Demo</div>
+      <h1 class="panel-title">足迹成片</h1>
+      <p class="panel-lead">帮刚旅行回来的普通人，用素材自带的时间和地点，把手机和相机里几百个照片、实况和视频整理好，再<b>选一种讲法</b>自动成片：路线记录、情绪短片、节奏混剪或主题讲述。AI 的每个选择都看得懂、换得掉。</p>
+
+      <section class="panel-sec">
+        <h2>演示场景</h2>
+        <div id="scenarioList" class="scenario-list"></div>
+      </section>
+
+      <section class="panel-sec">
+        <h2>流程 <span class="hint">点击可直接跳转</span></h2>
+        <ol id="stepList" class="step-list"></ol>
+      </section>
+
+      <section class="panel-sec notes" id="notes"></section>
+
+      <footer class="panel-foot">
+        <button class="link-btn" id="resetBtn">↺ 重置演示</button>
+        <p>非官方概念作品，仅作演示。界面中的“照片”均为 SVG 插画模拟，AI 结果为预设数据，不接入真实模型。</p>
+      </footer>
+    </aside>
+  </div>
+  <button class="panel-fab" id="panelFab">演示说明</button>
+
+  <script src="js/scenes.js"></script>
+  <script src="js/data.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
