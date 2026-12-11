@@ -81,7 +81,7 @@
   ];
   const NOTES = {
     home: ['入口', '首页的旅行卡片', [
-      '只在用户<b>主动打开小影</b>时出现，不发系统推送打扰。检测完全在本地，依据照片和视频自带的拍摄时间和地点。',
+      '只在用户<b>主动打开 App</b>时出现，不发系统推送打扰。检测完全在本地，依据照片和视频自带的拍摄时间和地点。',
       '卡片直接说「我们发现了什么」（重庆 · 440 个素材，其中 118 段视频），而不是泛泛的「试试 AI 成片」。',
       '「以后再说」只隐藏卡片；工具栏里的「足迹成片」是常驻的第二入口。',
     ]],
@@ -425,7 +425,7 @@
     drafts += `<div class="draft">${P('cheers', { v: 0 })}<div><div class="dt">小周生日</div><div class="dm">上周 · 1:15</div></div></div>`;
 
     return `<div class="screen-body home">
-      <header class="home-head"><div class="logo">小影<span class="tag">概念演示</span></div><div class="avatar">林</div></header>
+      <header class="home-head"><div class="logo">Vlog Studio<span class="tag">概念演示</span></div><div class="avatar">林</div></header>
       ${card}
       <div class="tools">${tools}</div>
       <div class="sec-title">我的草稿 <small>全部</small></div>
@@ -1208,7 +1208,7 @@
         <div class="poster-h"><div class="pe">MY FOOTPRINT</div><div class="pt">${T.title}</div><div class="pd">4.30 – 5.03 · ${list.length} 站 · ${list.length * 3} 个瞬间</div></div>
         ${routeMap(list, {})}
         <div class="poster-list">${list.map((s, i) => `<div><i style="background:${DAY_COLORS[s.day]}">${i + 1}</i>${esc(s.name)}</div>`).join('')}</div>
-        <div class="poster-f"><span>足迹成片 · 小影</span><span>扫码看 vlog</span></div>
+        <div class="poster-f"><span>足迹成片 · Vlog Studio</span><span>扫码看 vlog</span></div>
       </div>
       <div class="modal-btns"><button class="btn ghost on-dark" data-act="closeModal">关闭</button><button class="btn primary" data-act="savePoster">保存图片</button></div>`;
     m.classList.add('open');
@@ -1266,7 +1266,7 @@
   function showBanner() {
     const b = $('#banner');
     const n = alive().length;
-    b.innerHTML = `<span class="app-ic">${icon('route', 20)}</span><div><div class="bt">小影 · 足迹成片<span>现在</span></div><div class="bd">「${tripInfo().title}」整理好了：${n} ${isNoGps() ? '段' : '站'}、${n * 3} 个精选片段，点击查看 →</div></div>`;
+    b.innerHTML = `<span class="app-ic">${icon('route', 20)}</span><div><div class="bt">Vlog Studio · 足迹成片<span>现在</span></div><div class="bd">「${tripInfo().title}」整理好了：${n} ${isNoGps() ? '段' : '站'}、${n * 3} 个精选片段，点击查看 →</div></div>`;
     b.dataset.act = 'openBgResult';
     b.classList.add('show');
     clearTimeout(bannerTimer);
@@ -1537,7 +1537,7 @@
       $('#musicName').textContent = T.music[S.music].name;
       toast(`已换成「${T.music[S.music].name}」，剪辑点已按新节拍重新对齐`);
     },
-    proEdit() { toast('演示：进入小影剪辑器，时间轴已按段落分好'); },
+    proEdit() { toast('演示：进入完整剪辑器，时间轴已按段落分好'); },
     openExport() {
       PL.playing = false;
       syncPlayIcons();

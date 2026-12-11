@@ -28,7 +28,7 @@ After a trip, most people have hundreds of photos and clips and never edit them.
 - Grounded text: feelings appear only in the user's own words. Factual captions carry a source and must be confirmed. There is no AI voice-over and no generated imagery.
 - Failure paths as real flows: no trip detected, photos without location, a wrong camera clock, too little footage, interrupted generation and low storage.
 
-> "Photos" are SVG illustrations and all AI results are pre-scripted mock data; no real model is called. This is an unofficial concept piece, shown inside a mock-up of the 小影 video app for context only.
+> "Photos" are SVG illustrations and all AI results are pre-scripted mock data; no real model is called. This is a concept piece shown inside a generic, fictional video-editing app ("Vlog Studio").
 
 | Storyline grouped by stop | Why this clip was chosen |
 |:---:|:---:|
