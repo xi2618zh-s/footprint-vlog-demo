@@ -1,10 +1,23 @@
-# Footprint Vlog Demo
+# Footprint Vlog
 
-A clickable concept prototype for an AI travel-vlog feature. It uses the capture time and location already stored in a trip's photos, Live Photos and camera clips to build a stop-by-stop storyline, then cuts a vertical vlog in one of four narrative modes, and explains every choice it makes.
+**An AI travel-vlog concept: turn a trip's photos and clips into a route-based story, with every edit explained**
 
-**Live demo:** <https://xi2618zh-s.github.io/footprint-vlog-demo/>. No login needed. The interface is in Chinese.
+[![Live demo](https://img.shields.io/badge/live%20demo-GitHub%20Pages-2EA043?logo=github)](https://xi2618zh-s.github.io/footprint-vlog-demo/)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black)
+![No build step](https://img.shields.io/badge/build-none-lightgrey)
+![Product prototype](https://img.shields.io/badge/type-product%20prototype-8250DF)
 
-![Storyline screen with the presenter panel](docs/assets/00-overview.png)
+English | [简体中文](README.zh-CN.md)
+
+**[▶ Open the live demo](https://xi2618zh-s.github.io/footprint-vlog-demo/)** · no login · interface in Chinese
+
+After a trip, most people have hundreds of photos and clips and never edit them. This clickable prototype designs an AI feature that uses the capture time and location already stored in the media to build a stop-by-stop storyline, cut a vertical vlog in one of four narrative modes, and explain every choice so the user stays in control.
+
+<p align="center">
+  <img src="docs/assets/demo-flow.gif" width="300" alt="Walkthrough: home, scope, AI sorting, storyline, style, generation, preview, export">
+  &nbsp;&nbsp;
+  <img src="docs/assets/00-overview.png" width="520" alt="Storyline screen with the presenter panel">
+</p>
 
 ## Highlights
 
@@ -17,12 +30,11 @@ A clickable concept prototype for an AI travel-vlog feature. It uses the capture
 
 > "Photos" are SVG illustrations and all AI results are pre-scripted mock data; no real model is called. This is an unofficial concept piece, shown inside a mock-up of the 小影 video app for context only.
 
-<p align="center">
-  <img src="docs/assets/02-story-route.png" width="24%" alt="Storyline grouped by stop">
-  <img src="docs/assets/03-why-clip.png" width="24%" alt="Why this clip was chosen">
-  <img src="docs/assets/04-story-mood.png" width="24%" alt="Mood film mode">
-  <img src="docs/assets/08-preview-move.png" width="24%" alt="Preview with edit rationale">
-</p>
+| Storyline grouped by stop | Why this clip was chosen |
+|:---:|:---:|
+| <img src="docs/assets/02-story-route.png" width="260" alt="Storyline grouped by stop"> | <img src="docs/assets/03-why-clip.png" width="260" alt="Why this clip was chosen"> |
+| **Mood film mode** | **Preview with edit rationale** |
+| <img src="docs/assets/04-story-mood.png" width="260" alt="Mood film mode"> | <img src="docs/assets/08-preview-move.png" width="260" alt="Preview with edit rationale"> |
 
 ## Narrative Modes
 
@@ -72,7 +84,7 @@ cd footprint-vlog-demo
 python -m http.server 8765 --bind 127.0.0.1
 ```
 
-Open <http://127.0.0.1:8765>. `--bind 127.0.0.1` keeps the folder visible to this machine only.
+Open <http://127.0.0.1:8765>.
 
 ## Repository Structure
 
@@ -82,11 +94,7 @@ css/style.css     styles
 js/scenes.js      SVG illustrations and route maps
 js/data.js        mock trip data, narrative modes and music
 js/app.js         screens, interactions and the preview player
-docs/assets/      screenshots used in this README
+docs/assets/      screenshots and the walkthrough GIF used in this README
 ```
 
 No external CDN, fonts or images are loaded, so the page also opens on networks in mainland China.
-
-## 中文简介
-
-足迹成片：帮刚旅行回来的普通人，用素材自带的拍摄时间和地点，把手机和相机里几百个照片、实况和视频整理成按站排列的故事线，再选一种讲法自动成片（路线记录、情绪短片、节奏混剪、主题讲述）。AI 的每个选择都说明理由，都可以替换。非官方概念作品，仅作演示。
